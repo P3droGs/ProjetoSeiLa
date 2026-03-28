@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "CommonJS",
+    "rootDir": "./src",            // Adicione ou descomente esta linha
+    "outDir": "./dist",            // Adicione ou descomente esta linha
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*"],         // Certifique-se que isso está fora de compilerOptions
+  "exclude": ["node_modules"]
+}
